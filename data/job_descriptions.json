@@ -1,0 +1,602 @@
+[
+  {
+    "jd_id": "JD001",
+    "title": "Data Analyst Intern",
+    "company": "Kite Learning",
+    "description": "Join Kite Learning as a Data Analyst Intern for 3 months (remote). You will build weekly reports on orders and returns. We need someone who knows Python, Statistics and Microsoft Excel. Data Cleaning is a plus, not a must. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Statistics",
+      "Microsoft Excel",
+      "Teamwork",
+      "Python"
+    ]
+  },
+  {
+    "jd_id": "JD002",
+    "title": "Frontend Developer Intern",
+    "company": "Orbit Logistics",
+    "description": "Join Orbit Logistics as a Frontend Developer Intern for 6 months (hybrid in Delhi NCR). You will build screens for the customer app. You will use React, TypeScript, CSS and JavaScript every day. Nice to have: HTML. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "TypeScript",
+      "JavaScript",
+      "CSS"
+    ]
+  },
+  {
+    "jd_id": "JD003",
+    "title": "Backend Developer Intern",
+    "company": "Vayu Mobility",
+    "description": "Join Vayu Mobility as a Backend Developer Intern for 6 months (remote). You will build and test the APIs behind the app. You must be comfortable with Docker, REST APIs, PostgreSQL, Node.js and Git. Bonus if you have used Python. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "REST APIs",
+      "PostgreSQL",
+      "Node",
+      "Leadership",
+      "Docker"
+    ]
+  },
+  {
+    "jd_id": "JD004",
+    "title": "Content Writer Intern",
+    "company": "Orbit Logistics",
+    "description": "Orbit Logistics needs a Content Writer Intern for 3 months, hybrid in Delhi NCR. You will write guides and product pages. We need someone who knows Content Writing, Research and WordPress. Bonus if you have used SEO. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "SEO",
+      "WordPress",
+      "Research",
+      "Content Writing",
+      "SAP"
+    ]
+  },
+  {
+    "jd_id": "JD005",
+    "title": "Marketing Intern",
+    "company": "Nimbus AI Labs",
+    "description": "Nimbus AI Labs is hiring a Marketing Intern for 3 months (in Pune). You will run campaigns on two channels. We need someone who knows Canva, Email Marketing, Copywriting and Google Analytics. Bonus if you have used Social Media Marketing. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Email Marketing",
+      "Google Analytics",
+      "Canva",
+      "Copywriting",
+      "Machine Learning",
+      "Social Media Marketing"
+    ]
+  },
+  {
+    "jd_id": "JD006",
+    "title": "UI/UX Design Intern",
+    "company": "Kite Learning",
+    "description": "Kite Learning needs a UI/UX Design Intern for 4 months, remote. You will design new flows for the mobile app. You will use Wireframing, User Research, Figma and Design Systems every day. Nice to have: Prototyping. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Design Systems",
+      "User Research",
+      "Wireframing",
+      "Figma"
+    ]
+  },
+  {
+    "jd_id": "JD007",
+    "title": "Finance Intern",
+    "company": "Lumen Cloud Systems",
+    "description": "Join Lumen Cloud Systems as a Finance Intern for 4 months (remote). You will help close the books each month. We need someone who knows Financial Modelling, Microsoft Excel, Accounting and GST. Bonus if you have used Tally. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "Financial Modeling",
+      "Accounting",
+      "Microsoft Excel",
+      "GST",
+      "Kubernetes"
+    ]
+  },
+  {
+    "jd_id": "JD008",
+    "title": "Machine Learning Intern",
+    "company": "Tarang Media",
+    "description": "Join Tarang Media as a Machine Learning Intern for 6 months (remote). You will train and test models that rank products. You will use PyTorch, Python, SQL, Machine Learning and Statistics every day. Bonus if you have used Pandas. Good communication matters in this team. Stipend: Rs 15,000 a month.",
+    "predicted_tags": [
+      "Python",
+      "Statistics",
+      "SQL",
+      "Time Management",
+      "PyTorch"
+    ]
+  },
+  {
+    "jd_id": "JD009",
+    "title": "Customer Support Intern",
+    "company": "Saffron Foods",
+    "description": "Saffron Foods is hiring a Customer Support Intern for 4 months (in Pune). You will answer customer emails and chats. We need someone who knows Customer Support, Microsoft Excel and Written English. Bonus if you have used Zendesk. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Zendesk",
+      "Customer Support",
+      "Written English"
+    ]
+  },
+  {
+    "jd_id": "JD010",
+    "title": "HR Intern",
+    "company": "Tarang Media",
+    "description": "Tarang Media needs a HR Intern for 4 months, remote. You will screen applicants and set up interviews. You will use Recruiting, Interviewing and HR Operations every day. Microsoft Excel is a plus, not a must. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Recruiting"
+    ]
+  },
+  {
+    "jd_id": "JD011",
+    "title": "Data Analyst Intern",
+    "company": "Vayu Mobility",
+    "description": "Vayu Mobility needs a Data Analyst Intern for 3 months, remote. You will build weekly reports on orders and returns. You must be comfortable with Data Cleaning, SQL, Tableau, Microsoft Excel and Power BI. Bonus if you have used Python. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "SQL",
+      "Power BI",
+      "Data Cleaning",
+      "Leadership",
+      "Python",
+      "Tableau",
+      "Microsoft Excel"
+    ]
+  },
+  {
+    "jd_id": "JD012",
+    "title": "Frontend Developer Intern",
+    "company": "Lumen Cloud Systems",
+    "description": "Lumen Cloud Systems needs a Frontend Developer Intern for 3 months, hybrid in Delhi NCR. You will build screens for the customer app. You will use CSS, TypeScript and Git every day. Bonus if you have used HTML. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "TypeScript",
+      "Kubernetes",
+      "CSS",
+      "Git"
+    ]
+  },
+  {
+    "jd_id": "JD013",
+    "title": "Backend Developer Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health is hiring a Backend Developer Intern for 4 months (in Pune). You will build and test the APIs behind the app. You will use Node.js, PostgreSQL and Python every day. Nice to have: Docker. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "Problem Solving",
+      "Python",
+      "Node"
+    ]
+  },
+  {
+    "jd_id": "JD014",
+    "title": "Content Writer Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health needs a Content Writer Intern for 3 months, remote. You will write guides and product pages. We need someone who knows Research, SEO and Content Writing. WordPress is a plus, not a must. Good communication matters in this team. Stipend: Rs 15,000 a month.",
+    "predicted_tags": [
+      "Research",
+      "SEO"
+    ]
+  },
+  {
+    "jd_id": "JD015",
+    "title": "Marketing Intern",
+    "company": "Saffron Foods",
+    "description": "Saffron Foods needs a Marketing Intern for 3 months, hybrid in Bengaluru. You will run campaigns on two channels. You must be comfortable with Email Marketing, Copywriting, Google Analytics and Canva. Bonus if you have used Social Media Marketing. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Email Marketing",
+      "Copywriting",
+      "Leadership",
+      "Google Analytics"
+    ]
+  },
+  {
+    "jd_id": "JD016",
+    "title": "UI/UX Design Intern",
+    "company": "Saffron Foods",
+    "description": "Saffron Foods is hiring a UI/UX Design Intern for 3 months (hybrid in Delhi NCR). You will design new flows for the mobile app. You must be comfortable with Prototyping, Figma and Design Systems. Nice to have: Wireframing. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Prototyping",
+      "Design Systems"
+    ]
+  },
+  {
+    "jd_id": "JD017",
+    "title": "Finance Intern",
+    "company": "Kosha Fintech",
+    "description": "Join Kosha Fintech as a Finance Intern for 6 months (hybrid in Bengaluru). You will help close the books each month. Required: Tally, Accounting and Financial Modelling. Bonus if you have used GST. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Tally",
+      "Accounting",
+      "Financial Modeling"
+    ]
+  },
+  {
+    "jd_id": "JD018",
+    "title": "Machine Learning Intern",
+    "company": "Kosha Fintech",
+    "description": "Kosha Fintech is hiring a Machine Learning Intern for 6 months (hybrid in Bengaluru). You will train and test models that rank products. Required: Machine Learning, Pandas, SQL and PyTorch. Bonus if you have used Statistics. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "Pandas",
+      "SQL",
+      "Machine Learning",
+      "PyTorch",
+      "Blockchain"
+    ]
+  },
+  {
+    "jd_id": "JD019",
+    "title": "Customer Support Intern",
+    "company": "Tarang Media",
+    "description": "Tarang Media is hiring a Customer Support Intern for 4 months (hybrid in Delhi NCR). You will answer customer emails and chats. We need someone who knows Microsoft Excel, Customer Support and Written English. Bonus if you have used Zendesk. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Microsoft Excel",
+      "Teamwork",
+      "Customer Support"
+    ]
+  },
+  {
+    "jd_id": "JD020",
+    "title": "HR Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health is hiring a HR Intern for 6 months (remote). You will screen applicants and set up interviews. We need someone who knows Recruiting, Microsoft Excel and Interviewing. HR Operations is a plus, not a must. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Recruiting",
+      "Interviewing",
+      "Excel"
+    ]
+  },
+  {
+    "jd_id": "JD021",
+    "title": "Data Analyst Intern",
+    "company": "Brightlane Retail",
+    "description": "Brightlane Retail needs a Data Analyst Intern for 4 months, hybrid in Bengaluru. You will build weekly reports on orders and returns. Required: SQL, Tableau, Data Cleaning and Statistics. Nice to have: Python. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Tableau",
+      "Data Cleaning",
+      "SQL",
+      "Statistics"
+    ]
+  },
+  {
+    "jd_id": "JD022",
+    "title": "Frontend Developer Intern",
+    "company": "Kite Learning",
+    "description": "Kite Learning needs a Frontend Developer Intern for 3 months, remote. You will build screens for the customer app. We need someone who knows TypeScript, CSS, React, HTML and JavaScript. Git is a plus, not a must. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Git",
+      "React",
+      "CSS",
+      "TypeScript",
+      "JS"
+    ]
+  },
+  {
+    "jd_id": "JD023",
+    "title": "Backend Developer Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health needs a Backend Developer Intern for 3 months, remote. You will build and test the APIs behind the app. We need someone who knows Python, Docker, Node.js and REST APIs. Bonus if you have used PostgreSQL. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Node",
+      "Docker",
+      "API",
+      "Python",
+      "PostgreSQL",
+      "Communication"
+    ]
+  },
+  {
+    "jd_id": "JD024",
+    "title": "Content Writer Intern",
+    "company": "Kosha Fintech",
+    "description": "Kosha Fintech needs a Content Writer Intern for 6 months, hybrid in Delhi NCR. You will write guides and product pages. We need someone who knows WordPress, Copy Editing and SEO. Research is a plus, not a must. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "WordPress",
+      "Copy Editing",
+      "SEO"
+    ]
+  },
+  {
+    "jd_id": "JD025",
+    "title": "Marketing Intern",
+    "company": "Lumen Cloud Systems",
+    "description": "Join Lumen Cloud Systems as a Marketing Intern for 3 months (remote). You will run campaigns on two channels. We need someone who knows Canva, Google Analytics and Email Marketing. Social Media Marketing is a plus, not a must. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Email Marketing",
+      "Leadership",
+      "Google Analytics",
+      "Kubernetes",
+      "Canva"
+    ]
+  },
+  {
+    "jd_id": "JD026",
+    "title": "UI/UX Design Intern",
+    "company": "Brightlane Retail",
+    "description": "Brightlane Retail needs a UI/UX Design Intern for 4 months, hybrid in Delhi NCR. You will design new flows for the mobile app. We need someone who knows Wireframing, Design Systems and Figma. Prototyping is a plus, not a must. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Leadership",
+      "Design Systems",
+      "Wireframing",
+      "Figma"
+    ]
+  },
+  {
+    "jd_id": "JD027",
+    "title": "Finance Intern",
+    "company": "Tarang Media",
+    "description": "Tarang Media needs a Finance Intern for 6 months, in Pune. You will help close the books each month. You will use GST, Accounting, Tally and Financial Modelling every day. Nice to have: Microsoft Excel. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Problem Solving",
+      "Tally",
+      "Financial Modeling"
+    ]
+  },
+  {
+    "jd_id": "JD028",
+    "title": "Machine Learning Intern",
+    "company": "Lumen Cloud Systems",
+    "description": "Join Lumen Cloud Systems as a Machine Learning Intern for 4 months (hybrid in Delhi NCR). You will train and test models that rank products. You will use Machine Learning, Pandas and PyTorch every day. Bonus if you have used Python. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Pandas",
+      "Python",
+      "PyTorch"
+    ]
+  },
+  {
+    "jd_id": "JD029",
+    "title": "Customer Support Intern",
+    "company": "Kite Learning",
+    "description": "Kite Learning is hiring a Customer Support Intern for 3 months (remote). You will answer customer emails and chats. You must be comfortable with Microsoft Excel, Written English and Zendesk. Nice to have: Customer Support. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Microsoft Excel",
+      "Written English",
+      "Customer Support"
+    ]
+  },
+  {
+    "jd_id": "JD030",
+    "title": "HR Intern",
+    "company": "Kosha Fintech",
+    "description": "Join Kosha Fintech as a HR Intern for 3 months (hybrid in Bengaluru). You will screen applicants and set up interviews. Required: Microsoft Excel, HR Operations and Recruiting. Interviewing is a plus, not a must. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Excel",
+      "Recruiting",
+      "HR Operations",
+      "Blockchain",
+      "Leadership"
+    ]
+  },
+  {
+    "jd_id": "JD031",
+    "title": "Data Analyst Intern",
+    "company": "Tarang Media",
+    "description": "Join Tarang Media as a Data Analyst Intern for 3 months (in Pune). You will build weekly reports on orders and returns. You will use Data Cleaning, Microsoft Excel, Python and Statistics every day. SQL is a plus, not a must. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Data Cleaning",
+      "Python",
+      "Communication",
+      "Excel",
+      "Statistics"
+    ]
+  },
+  {
+    "jd_id": "JD032",
+    "title": "Frontend Developer Intern",
+    "company": "Vayu Mobility",
+    "description": "Vayu Mobility needs a Frontend Developer Intern for 4 months, in Pune. You will build screens for the customer app. You will use React, HTML, JavaScript and Git every day. Bonus if you have used CSS. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "HTML",
+      "Git",
+      "React",
+      "JavaScript"
+    ]
+  },
+  {
+    "jd_id": "JD033",
+    "title": "Backend Developer Intern",
+    "company": "Saffron Foods",
+    "description": "Saffron Foods needs a Backend Developer Intern for 6 months, in Pune. You will build and test the APIs behind the app. Required: Python, Node.js, PostgreSQL and Git. Nice to have: REST APIs. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Node.js",
+      "Postgres",
+      "Python",
+      "Git"
+    ]
+  },
+  {
+    "jd_id": "JD034",
+    "title": "Content Writer Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health needs a Content Writer Intern for 4 months, hybrid in Delhi NCR. You will write guides and product pages. You will use WordPress, Research and Content Writing every day. Nice to have: SEO. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "WordPress",
+      "Content Writing",
+      "Research",
+      "SEO"
+    ]
+  },
+  {
+    "jd_id": "JD035",
+    "title": "Marketing Intern",
+    "company": "Kosha Fintech",
+    "description": "Join Kosha Fintech as a Marketing Intern for 4 months (remote). You will run campaigns on two channels. You will use Email Marketing, Google Analytics, Copywriting and Canva every day. Nice to have: Social Media Marketing. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Google Analytics",
+      "Canva",
+      "Blockchain",
+      "Email Marketing",
+      "Social Media Marketing",
+      "Copywriting"
+    ]
+  },
+  {
+    "jd_id": "JD036",
+    "title": "UI/UX Design Intern",
+    "company": "Tarang Media",
+    "description": "Tarang Media is hiring a UI/UX Design Intern for 3 months (remote). You will design new flows for the mobile app. Required: User Research, Figma and Wireframing. Design Systems is a plus, not a must. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "Wireframing",
+      "Figma",
+      "User Research"
+    ]
+  },
+  {
+    "jd_id": "JD037",
+    "title": "Finance Intern",
+    "company": "Kite Learning",
+    "description": "Join Kite Learning as a Finance Intern for 6 months (in Pune). You will help close the books each month. You will use Financial Modelling, Tally and Accounting every day. Bonus if you have used GST. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "Financial Modelling",
+      "Accounting",
+      "Tally"
+    ]
+  },
+  {
+    "jd_id": "JD038",
+    "title": "Machine Learning Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health needs a Machine Learning Intern for 4 months, hybrid in Bengaluru. You will train and test models that rank products. You must be comfortable with Pandas, SQL, Python, PyTorch and Statistics. Bonus if you have used Machine Learning. Good communication matters in this team. Stipend: Rs 15,000 a month.",
+    "predicted_tags": [
+      "SQL",
+      "Python",
+      "Machine Learning",
+      "Pandas",
+      "PyTorch",
+      "Statistics"
+    ]
+  },
+  {
+    "jd_id": "JD039",
+    "title": "Customer Support Intern",
+    "company": "Brightlane Retail",
+    "description": "Brightlane Retail is hiring a Customer Support Intern for 6 months (in Pune). You will answer customer emails and chats. You will use Microsoft Excel, Customer Support and Written English every day. Zendesk is a plus, not a must. Good communication matters in this team. Stipend: Rs 15,000 a month.",
+    "predicted_tags": [
+      "Zendesk",
+      "Written English",
+      "Microsoft Excel",
+      "Teamwork",
+      "Customer Support"
+    ]
+  },
+  {
+    "jd_id": "JD040",
+    "title": "HR Intern",
+    "company": "Orbit Logistics",
+    "description": "Orbit Logistics needs a HR Intern for 3 months, hybrid in Delhi NCR. You will screen applicants and set up interviews. Required: Recruiting, Interviewing and Microsoft Excel. HR Operations is a plus, not a must. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "Recruiting",
+      "Microsoft Excel",
+      "Interviewing",
+      "Leadership",
+      "SAP",
+      "HR Operations"
+    ]
+  },
+  {
+    "jd_id": "JD041",
+    "title": "Data Analyst Intern",
+    "company": "Nimbus AI Labs",
+    "description": "Nimbus AI Labs needs a Data Analyst Intern for 6 months, in Pune. You will build weekly reports on orders and returns. You must be comfortable with Power BI, Data Cleaning and Microsoft Excel. Bonus if you have used SQL. Good communication matters in this team. Stipend: Rs 15,000 a month.",
+    "predicted_tags": [
+      "Machine Learning",
+      "Data Cleaning",
+      "Microsoft Excel"
+    ]
+  },
+  {
+    "jd_id": "JD042",
+    "title": "Frontend Developer Intern",
+    "company": "Vayu Mobility",
+    "description": "Join Vayu Mobility as a Frontend Developer Intern for 4 months (hybrid in Bengaluru). You will build screens for the customer app. We need someone who knows JavaScript, React and Git. CSS is a plus, not a must. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "JavaScript",
+      "Git",
+      "React"
+    ]
+  },
+  {
+    "jd_id": "JD043",
+    "title": "Backend Developer Intern",
+    "company": "Pebble Health",
+    "description": "Join Pebble Health as a Backend Developer Intern for 3 months (remote). You will build and test the APIs behind the app. Required: REST APIs, PostgreSQL and Node.js. Nice to have: Git. Good communication matters in this team. Stipend: Rs 12,000 a month.",
+    "predicted_tags": [
+      "Node",
+      "Git"
+    ]
+  },
+  {
+    "jd_id": "JD044",
+    "title": "Content Writer Intern",
+    "company": "Orbit Logistics",
+    "description": "Join Orbit Logistics as a Content Writer Intern for 6 months (hybrid in Bengaluru). You will write guides and product pages. Required: SEO, Content Writing and Copy Editing. Bonus if you have used Research. Good communication matters in this team. Stipend: Rs 20,000 a month.",
+    "predicted_tags": [
+      "SAP",
+      "Research",
+      "Content Writing",
+      "SEO"
+    ]
+  },
+  {
+    "jd_id": "JD045",
+    "title": "Marketing Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health needs a Marketing Intern for 6 months, hybrid in Delhi NCR. You will run campaigns on two channels. You will use Copywriting, Email Marketing and Social Media Marketing every day. Nice to have: Canva. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Email Marketing",
+      "Social Media"
+    ]
+  },
+  {
+    "jd_id": "JD046",
+    "title": "UI/UX Design Intern",
+    "company": "Kite Learning",
+    "description": "Join Kite Learning as a UI/UX Design Intern for 6 months (in Pune). You will design new flows for the mobile app. You will use User Research, Design Systems, Figma and Prototyping every day. Nice to have: Wireframing. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Wireframing",
+      "Prototyping",
+      "User Research",
+      "Problem Solving"
+    ]
+  },
+  {
+    "jd_id": "JD047",
+    "title": "Finance Intern",
+    "company": "Orbit Logistics",
+    "description": "Join Orbit Logistics as a Finance Intern for 4 months (remote). You will help close the books each month. You will use Tally, Financial Modelling, GST and Microsoft Excel every day. Nice to have: Accounting. Good communication matters in this team. Stipend: Rs 15,000 a month.",
+    "predicted_tags": [
+      "Accounting",
+      "Excel",
+      "SAP",
+      "Tally",
+      "GST",
+      "Financial Modeling"
+    ]
+  },
+  {
+    "jd_id": "JD048",
+    "title": "Machine Learning Intern",
+    "company": "Saffron Foods",
+    "description": "Saffron Foods needs a Machine Learning Intern for 3 months, hybrid in Delhi NCR. You will train and test models that rank products. You will use Pandas, Python, Machine Learning, SQL and Statistics every day. Bonus if you have used PyTorch. Good communication matters in this team. Stipend: Rs 15,000 a month.",
+    "predicted_tags": [
+      "PyTorch",
+      "SQL",
+      "Statistics",
+      "Python",
+      "Pandas",
+      "ML"
+    ]
+  },
+  {
+    "jd_id": "JD049",
+    "title": "Customer Support Intern",
+    "company": "Pebble Health",
+    "description": "Pebble Health is hiring a Customer Support Intern for 3 months (in Pune). You will answer customer emails and chats. You will use Microsoft Excel, Customer Support and Written English every day. Zendesk is a plus, not a must. Good communication matters in this team. Stipend: Rs 8,000 a month.",
+    "predicted_tags": [
+      "Written English",
+      "Zendesk"
+    ]
+  },
+  {
+    "jd_id": "JD050",
+    "title": "HR Intern",
+    "company": "Vayu Mobility",
+    "description": "Vayu Mobility needs a HR Intern for 3 months, remote. You will screen applicants and set up interviews. Required: HR Operations, Microsoft Excel and Recruiting. Nice to have: Interviewing. Good communication matters in this team. Stipend: Rs 10,000 a month.",
+    "predicted_tags": [
+      "Interviewing",
+      "Excel",
+      "HR Operations",
+      "Recruiting"
+    ]
+  }
+]
