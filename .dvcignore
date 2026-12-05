@@ -1,3 +1,7 @@
-# Add patterns of files dvc should ignore, which could improve
-# the performance. Learn more at
-# https://dvc.org/doc/user-guide/dvcignore
+# Local environments and generated artifacts are not dataset inputs.
+.venv/
+venv/
+3.12/
+__pycache__/
+.pytest_cache/
+output/

@@ -107,6 +107,20 @@ def score_all(
         metric: sum(job[metric] for job in jobs) / count if count else 0.0
         for metric in ("precision", "recall", "f1")
     }
+    totals = {
+        "tp": sum(job["tp"] for job in jobs),
+        "fp": sum(job["fp"] for job in jobs),
+        "fn": sum(job["fn"] for job in jobs),
+    }
+    micro_precision = _ratio(totals["tp"], totals["tp"] + totals["fp"])
+    micro_recall = _ratio(totals["tp"], totals["tp"] + totals["fn"])
+    micro = {
+        "precision": micro_precision,
+        "recall": micro_recall,
+        "f1": _ratio(
+            2 * micro_precision * micro_recall, micro_precision + micro_recall
+        ),
+    }
     patterns = [
         {"error_type": error_type, "count": pattern_counts[error_type]}
         for error_type in ("false_negative", "false_positive", "unmapped_prediction")
@@ -114,11 +128,8 @@ def score_all(
     return {
         "jobs": jobs,
         "macro": macro,
-        "totals": {
-            "tp": sum(job["tp"] for job in jobs),
-            "fp": sum(job["fp"] for job in jobs),
-            "fn": sum(job["fn"] for job in jobs),
-        },
+        "micro": micro,
+        "totals": totals,
         "error_rows": errors,
         "error_patterns": patterns,
     }

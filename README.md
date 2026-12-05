@@ -1,45 +1,36 @@
-# Job Tag Evaluator
+# Job Tag Evaluation
 
-A small Python command-line project that compares model-predicted skill tags with human-labeled required and optional skills. It writes a Markdown summary and an errors CSV.
+## The check
 
-## Requirements
+I compared the model’s tags for all 50 synthetic job descriptions with a reference label set using the supplied 54-skill taxonomy. Explicitly required, needed, or daily-use skills count as **required**. Skills described as “nice to have,” a “bonus,” or “a plus” count as **optional**. A predicted required skill is a true positive; an unrequested or out-of-taxonomy prediction is a false positive; an omitted required skill is a false negative. Optional skills are ignored whether predicted or missed. Known aliases map to canonical tags, for example `Node` → `Node.js`, `Excel` → `Microsoft Excel`, and `JS` → `JavaScript`.
 
-- Python 3.11+
-- `rapidfuzz`
+## Run the evaluation
 
-Install the runtime dependency and run the evaluator from this directory:
+From the project root, use Python 3.11 or newer. Create and activate a virtual environment, install the dependency, and run the entry point:
 
 ```sh
+python -m venv .venv
+source .venv/bin/activate
 python -m pip install -r requirements.txt
 python run_eval.py
 ```
 
-To run the unit tests, install `pytest` separately and use `python -m pytest`.
+Open `output/report.md` for the summary and `output/errors.csv` for individual errors.
 
-## Input files
+## Results
 
-- `data/job_descriptions.json` contains the 50 jobs and their model tags converted from the supplied `job-descriptions-tagged.csv`.
-- `data/skill_taxonomy.json` contains the 54 allowed skills, explicit aliases, and optional-language markers converted from the supplied `skill-list.csv` and project design.
-- `data/ground_truth.template.json` has one blank label record for every job. Copy it to `data/ground_truth.json` and fill in the human labels before running:
+Macro averages give each job equal weight: **86.7% precision, 85.1% recall, and 83.7% F1**. Pooled across the labels, there were **152 true positives, 28 false positives, and 25 false negatives**. Pooled precision was **84.4%** (152/180 scored predictions); pooled recall was **85.9%** (152/177 required skills), so **14.1% of required skills were missed**. Twenty predictions matched optional labels and were excluded from scoring.
 
-```sh
-cp data/ground_truth.template.json data/ground_truth.json
-```
+## Three failure patterns
 
-Use only canonical names from `skill_taxonomy.json` in both `required_tags` and `optional_tags`. Every job ID must appear exactly once. Do not put one skill in both lists. If `ground_truth.json` is missing, the loader gives this setup instruction; if IDs or tags are invalid, it stops with a data validation error.
+1. **Missed required skills :** JD010 omitted Interviewing and HR Operations; JD043 omitted REST APIs and PostgreSQL; JD046 omitted Figma and Design Systems.
+2. **Unsupported tags that exist in the taxonomy :** JD007 predicted Kubernetes, JD018 predicted Blockchain, and JD044 predicted SAP, none requested in those descriptions.
+3. **Tags outside the taxonomy :** JD003 predicted Leadership, JD008 predicted Time Management, and JD023 predicted Communication.
 
-The template is intentionally blank because no human-labeled ground truth was provided. The evaluator does not infer truth labels from the description or model output.
+## First fix
 
-## Matching and scoring
+Add a taxonomy-constrained, evidence-backed extraction step. Each emitted tag must map to a canonical skill and have supporting text; the step should identify optional wording and check for explicit required skills the model left out. This targets unsupported tags and omissions together. Evaluate it on a separately labeled holdout set using the same rubric. Compare macro and pooled precision, recall, F1, and all three error counts; require fewer errors without reducing required-skill recall.
 
-The matcher checks canonical names and explicit synonyms first, then fuzzy-matches against the taxonomy at a 90/100 similarity threshold. Ties at the best score remain unmatched. Unmatched model predictions are retained and counted as false positives. Duplicate predictions that resolve to the same label count once.
+## Codex assistance
 
-Required labels determine true positives and false negatives. Optional labels are ignored whether the model predicts them or leaves them out. Precision, recall, and F1 use 0 when a denominator is zero. The report's headline metrics are macro-averages across jobs, so each job has equal weight.
-
-## Outputs
-
-After a successful run:
-
-- `output/report.md` contains the macro metrics, error-pattern counts, and per-job scores.
-- `output/errors.csv` contains `jd_id`, `tag`, and `error_type` rows for false negatives, false positives, and predictions outside the taxonomy.
-
+Codex assisted with code writing and documentation; the project architecture and code structure were defined by the user.

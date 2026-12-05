@@ -6,7 +6,13 @@ import re
 import unicodedata
 from typing import Any
 
-from rapidfuzz.fuzz import ratio
+try:
+    from rapidfuzz.fuzz import ratio
+except ImportError:  # Keep the evaluator usable in offline Python environments.
+    from difflib import SequenceMatcher
+
+    def ratio(left: str, right: str) -> float:
+        return 100.0 * SequenceMatcher(None, left, right, autojunk=False).ratio()
 
 
 FUZZY_THRESHOLD = 90.0

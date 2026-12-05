@@ -17,6 +17,7 @@ def write_report(results: dict[str, Any], out_dir: str | Path = "output") -> Non
     output.mkdir(parents=True, exist_ok=True)
 
     macro = results["macro"]
+    micro = results["micro"]
     totals = results["totals"]
     jobs = results["jobs"]
     lines = [
@@ -26,16 +27,22 @@ def write_report(results: dict[str, Any], out_dir: str | Path = "output") -> Non
         "",
         "## Macro-average metrics",
         "",
-        "| Precision | Recall | F1 | TP | FP | FN |",
-        "| ---: | ---: | ---: | ---: | ---: | ---: |",
-        (
-            f"| {macro['precision']:.3f} | {macro['recall']:.3f} | {macro['f1']:.3f} "
-            f"| {totals['tp']} | {totals['fp']} | {totals['fn']} |"
-        ),
+        "| Precision | Recall | F1 |",
+        "| ---: | ---: | ---: |",
+        f"| {macro['precision']:.3f} | {macro['recall']:.3f} | {macro['f1']:.3f} |",
         "",
         "Scores are macro-averaged across jobs. Optional tags are ignored: they do not count "
         "as true positives, false positives, or false negatives. A metric with a zero "
         "denominator is reported as 0.000.",
+        "",
+        "## Pooled counts and rates",
+        "",
+        "| TP | FP | FN | Precision | Recall | F1 |",
+        "| ---: | ---: | ---: | ---: | ---: | ---: |",
+        (
+            f"| {totals['tp']} | {totals['fp']} | {totals['fn']} "
+            f"| {micro['precision']:.3f} | {micro['recall']:.3f} | {micro['f1']:.3f} |"
+        ),
         "",
         "## Error patterns",
         "",

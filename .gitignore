@@ -1,6 +1,16 @@
+# Python bytecode and caches
 __pycache__/
-.pytest_cache/
+*.py[cod]
+*$py.class
+
+# Local Python environments
 .venv/
-output/
+venv/
 3.12/
+
+# Test cache
+.pytest_cache/
+
+# Generated evaluation reports
+/output/
 
